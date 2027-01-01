@@ -1,0 +1,3466 @@
+{
+  "67e179c98011d62426c9412d": {
+    "itemTplToClone": "60a283193cb70855c43a381d",
+    "parentId": "5448e54d4bdc2dcc718b4568",
+    "handbookParentId": "5b5f701386f774093f2ecf0f",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "379295e8d4ec1a76caae804a",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "Plate": "674815ecfa618fdddb714eb2",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "379295e8d4ec1a76caae804b",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "Plate": "674815ecfa618fdddb714eb2",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Left_side_plate",
+          "_id": "379295e8d4ec1a76caae804c",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "Plate": "674815ecb438268ce97a5840",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Right_side_plate",
+          "_id": "379295e8d4ec1a76caae804d",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "Plate": "674815ecb438268ce97a5840",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_front",
+          "_id": "379295e8d4ec1a76caae804e",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec6117b257c6e111c8"
+                ],
+                "Plate": "674815ec6117b257c6e111c8",
+                "armorColliders": [
+                  "RibcageLow",
+                  "RibcageUp"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_back",
+          "_id": "379295e8d4ec1a76caae804f",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec641a9f1bb68bab6d"
+                ],
+                "Plate": "674815ec641a9f1bb68bab6d",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_left",
+          "_id": "bcf549ec0f6b4d05fc152758",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecdb459a28b668fc79"
+                ],
+                "Plate": "674815ecdb459a28b668fc79",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "soft_armor_right",
+          "_id": "3122c668acfe4cfbff3d2b7f",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ece3ded39022053fae"
+                ],
+                "Plate": "674815ece3ded39022053fae",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Collar",
+          "_id": "6d4fff8967e32ca01556e1bf",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecf20ca8e28a207007"
+                ],
+                "Plate": "674815ecf20ca8e28a207007",
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_l",
+          "_id": "f52d49899c74a914e3d07ab2",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815eccd14065e712fcea8"
+                ],
+                "Plate": "674815eccd14065e712fcea8",
+                "armorColliders": [
+                  "LeftUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_r",
+          "_id": "4ec567aaa60e37d2aaf1c82c",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec15d194e288db973c"
+                ],
+                "Plate": "674815ec15d194e288db973c",
+                "armorColliders": [
+                  "RightUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin",
+          "_id": "0cd2be4119ce5eb8a8197ca9",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecb6ec0fc993474613"
+                ],
+                "Plate": "674815ecb6ec0fc993474613",
+                "armorColliders": [
+                  "Pelvis"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "RepairCost": 50,
+      "RepairSpeed": 10,
+      "Weight": 10,
+      "ExaminedByDefault": false,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/armor_custom_thorintcar/natalya_genpro4_integrated_carrier0000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 1100000,
+    "fleaPriceRoubles": 1100000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 4 Combat Prototype Body Armour",
+        "shortName": "SI-GP4 Armour",
+        "description": "Skynet Innovations chose the NFM THOR Integrated Carrier for its heavy reconnaissance prototype. The engineers kept the THOR’s familiar layout, upgraded its class 3 aramid panels to class 4 and fitted lighter polyethylene plates. An insider at Skynet Innovations’ testing facilities stole the first sets of Gen Pro combat prototypes and sold them to Natalya.\n\nSupplied with four class 4 GP4 plates. Accepts GP4, GP5 and GP6 plates in the corresponding front, back and side pockets."
+      }
+    }
+  },
+  "67e179c935563e326180ce7d": {
+    "itemTplToClone": "68947a4be4bf255d1b0ca746",
+    "parentId": "6ae864769f8be12373086334",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "379295e8d4ec1a76caae804a",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "Plate": "674815ec1cdb889b12c31100",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "379295e8d4ec1a76caae804b",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "Plate": "674815ec1cdb889b12c31100",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Left_side_plate",
+          "_id": "379295e8d4ec1a76caae804c",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "Plate": "674815ecac9e7d07dd19b3b4",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Right_side_plate",
+          "_id": "379295e8d4ec1a76caae804d",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "Plate": "674815ecac9e7d07dd19b3b4",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_front",
+          "_id": "379295e8d4ec1a76caae804e",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec8d8662dfb3fc1a3e"
+                ],
+                "Plate": "674815ec8d8662dfb3fc1a3e",
+                "armorColliders": [
+                  "RibcageUp",
+                  "RibcageLow"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_back",
+          "_id": "379295e8d4ec1a76caae804f",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec31070cbae03365b2"
+                ],
+                "Plate": "674815ec31070cbae03365b2",
+                "armorColliders": [
+                  "SpineTop",
+                  "SpineDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_left",
+          "_id": "bcf549ec0f6b4d05fc152758",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ec89e3e2c55c654b08"
+                ],
+                "Plate": "674815ec89e3e2c55c654b08",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "soft_armor_right",
+          "_id": "3122c668acfe4cfbff3d2b7f",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "674815ecdddc59b1d72b2169"
+                ],
+                "Plate": "674815ecdddc59b1d72b2169",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Collar",
+          "_id": "6d4fff8967e32ca01556e1bf",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67481bf4c77efad1cb48527f"
+                ],
+                "Plate": "67481bf4c77efad1cb48527f",
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_l",
+          "_id": "f52d49899c74a914e3d07ab2",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67481bf46fa544e0d0357e7e"
+                ],
+                "Plate": "67481bf46fa544e0d0357e7e",
+                "armorColliders": [
+                  "LeftUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_r",
+          "_id": "4ec567aaa60e37d2aaf1c82c",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67481bf474ac349eced3014e"
+                ],
+                "Plate": "67481bf474ac349eced3014e",
+                "armorColliders": [
+                  "RightUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin",
+          "_id": "0cd2be4119ce5eb8a8197ca9",
+          "_parent": "67e179c935563e326180ce7d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67481bf4cc9bed5d1db21528"
+                ],
+                "Plate": "67481bf4cc9bed5d1db21528",
+                "armorColliders": [
+                  "Pelvis"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_isPlateSlot": true,
+          "_isPatronSlot": false,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "RepairCost": 50,
+      "RepairSpeed": 10,
+      "Weight": 11,
+      "ExaminedByDefault": false,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/rig_bd4_firstspear/natalya_genpro5_firstspear000000000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 1500000,
+    "fleaPriceRoubles": 1500000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 5 Combat Prototype Body Armour",
+        "shortName": "SI-GP5 Armour",
+        "description": "Based on the FirstSpear Siege-R Optimized M.A.S.S. Plate Carrier, the GP5 was built for infantry trials. Skynet Innovations raised the integrated armour from class 3 to class 5, extending that protection beyond the edges of the hard plates. The GP5 suits were due for field trials when Natalya’s insider stole them from the testing facilities and sold them to her.\n\nSupplied with four class 5 GP5 plates. Accepts GP4, GP5 and GP6 plates in the corresponding front, back and side pockets."
+      }
+    }
+  },
+  "67e179c99591ffcd472a270a": {
+    "itemTplToClone": "5b44cd8b86f774503d30cba2",
+    "parentId": "5448e54d4bdc2dcc718b4568",
+    "handbookParentId": "5b5f701386f774093f2ecf0f",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "379295e8d4ec1a76caae804a",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": false,
+                "Plate": "674815eccc95c1ad849a9b75",
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "379295e8d4ec1a76caae804b",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": false,
+                "Plate": "674815eccc95c1ad849a9b75",
+                "Filter": [
+                  "674815ecfa618fdddb714eb2",
+                  "674815ec1cdb889b12c31100",
+                  "674815eccc95c1ad849a9b75"
+                ],
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Left_side_plate",
+          "_id": "379295e8d4ec1a76caae804c",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": false,
+                "Plate": "674815ec6166071f5c4c0074",
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Right_side_plate",
+          "_id": "379295e8d4ec1a76caae804d",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": false,
+                "Plate": "674815ec6166071f5c4c0074",
+                "Filter": [
+                  "674815ecb438268ce97a5840",
+                  "674815ecac9e7d07dd19b3b4",
+                  "674815ec6166071f5c4c0074"
+                ],
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_front",
+          "_id": "379295e8d4ec1a76caae804e",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf40d9547b0aedb624a",
+                "Filter": [
+                  "67481bf40d9547b0aedb624a"
+                ],
+                "armorColliders": [
+                  "RibcageLow",
+                  "RibcageUp"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_back",
+          "_id": "379295e8d4ec1a76caae804f",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf4c3dfefbad9cb28ac",
+                "Filter": [
+                  "67481bf4c3dfefbad9cb28ac"
+                ],
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Soft_armor_left",
+          "_id": "bcf549ec0f6b4d05fc152758",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf46267aa430cf15cd4",
+                "Filter": [
+                  "67481bf46267aa430cf15cd4"
+                ],
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "soft_armor_right",
+          "_id": "3122c668acfe4cfbff3d2b7f",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf48712e0d318e274ce",
+                "Filter": [
+                  "67481bf48712e0d318e274ce"
+                ],
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Collar",
+          "_id": "6d4fff8967e32ca01556e1bf",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf41c82c08a792913fa",
+                "Filter": [
+                  "67481bf41c82c08a792913fa"
+                ],
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_l",
+          "_id": "f52d49899c74a914e3d07ab2",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf486f9d98bbd700a6c",
+                "Filter": [
+                  "67481bf486f9d98bbd700a6c"
+                ],
+                "armorColliders": [
+                  "LeftUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Shoulder_r",
+          "_id": "4ec567aaa60e37d2aaf1c82c",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf456c6ae99674319e3",
+                "Filter": [
+                  "67481bf456c6ae99674319e3"
+                ],
+                "armorColliders": [
+                  "RightUpperArm"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin",
+          "_id": "0cd2be4119ce5eb8a8197ca9",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf4cc19dfda170096f1",
+                "Filter": [
+                  "67481bf4cc19dfda170096f1"
+                ],
+                "armorColliders": [
+                  "Pelvis"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Groin_back",
+          "_id": "61570bd398ec4fd6f2f5ed87",
+          "_parent": "67e179c98011d62426c9412d",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67481bf499015cbb8dc01861",
+                "Filter": [
+                  "67481bf499015cbb8dc01861"
+                ],
+                "armorColliders": [
+                  "PelvisBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "RepairCost": 50,
+      "RepairSpeed": 10,
+      "Weight": 12,
+      "ExaminedByDefault": false,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/armor_iotv/natalya_genpro6_iotv00000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 2000000,
+    "fleaPriceRoubles": 2000000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 6 Combat Prototype Body Armour",
+        "shortName": "SI-GP6 Armour",
+        "description": "Skynet Innovations based its assault prototype on the IOTV Gen4 Full Protection Kit. Engineers reinforced the integrated armour from class 3 to class 6, including the collar, upper arms and groin. At 18.4 kg fully plated, the GP6 was the heaviest suit in the trials. Shortly before the programme was suspended, Natalya’s insider stole several GP6 suits from the testing facilities and sold them to her.\n\nSupplied with four class 6 GP6 plates. Accepts GP4, GP5 and GP6 plates in the corresponding front, back and side pockets."
+      }
+    }
+  },
+  "674815ecfa618fdddb714eb2": {
+    "itemTplToClone": "656fb21fa0dce000a2020f7c",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "4",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 1.5,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 100000,
+    "fleaPriceRoubles": 100000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype Front/Back Plate",
+        "shortName": "GP4 F/B",
+        "description": "Skynet Innovations replaced the aluminium in the NewSphereTech level III design with ultra-high-molecular-weight polyethylene. The GP4 prototype weighs 1.5 kg, down from 2.15 kg, and provides class 4 protection. Fits the front or back pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815ec1cdb889b12c31100": {
+    "itemTplToClone": "656fb21fa0dce000a2020f7c",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "5",
+      "Durability": 45,
+      "MaxDurability": 45,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 1.75,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 150000,
+    "fleaPriceRoubles": 150000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype Front/Back Plate",
+        "shortName": "GP5 F/B",
+        "description": "Skynet Innovations replaced the aluminium in the NewSphereTech level III design with ultra-high-molecular-weight polyethylene. The GP5 prototype weighs 1.75 kg, down from 2.15 kg, and provides class 5 protection. Fits the front or back pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815eccc95c1ad849a9b75": {
+    "itemTplToClone": "656fb21fa0dce000a2020f7c",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "6",
+      "Durability": 50,
+      "MaxDurability": 50,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 2,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 225000,
+    "fleaPriceRoubles": 225000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype Front/Back Plate",
+        "shortName": "GP6 F/B",
+        "description": "Skynet Innovations replaced the aluminium in the NewSphereTech level III design with ultra-high-molecular-weight polyethylene. The GP6 prototype weighs 2 kg, down from 2.15 kg, and provides class 6 protection. Fits the front or back pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815ecb438268ce97a5840": {
+    "itemTplToClone": "6557458f83942d705f0c4962",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "4",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 0.9,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 75000,
+    "fleaPriceRoubles": 75000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype Side Plate",
+        "shortName": "GP4 Side Plate",
+        "description": "Based on the ceramic SSAPI level III+ side plate, the GP4 uses a polyethylene composite developed by Skynet Innovations. The redesign raises durability from 15 to 40 and provides class 4 protection. Fits either side pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815ecac9e7d07dd19b3b4": {
+    "itemTplToClone": "6557458f83942d705f0c4962",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "5",
+      "Durability": 45,
+      "MaxDurability": 45,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 1,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 100000,
+    "fleaPriceRoubles": 100000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype Side Plate",
+        "shortName": "GP5 Side Plate",
+        "description": "Based on the ceramic SSAPI level III+ side plate, the GP5 uses a polyethylene composite developed by Skynet Innovations. The redesign raises durability from 15 to 45 and provides class 5 protection. Fits either side pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815ec6166071f5c4c0074": {
+    "itemTplToClone": "6557458f83942d705f0c4962",
+    "parentId": "644120aa86ffbe10ee032b6f",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ArmorType": "Heavy",
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "6",
+      "Durability": 50,
+      "MaxDurability": 50,
+      "RepairCost": 107,
+      "RepairSpeed": 0,
+      "Weight": 1.2,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 150000,
+    "fleaPriceRoubles": 150000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype Side Plate",
+        "shortName": "GP6 Side Plate",
+        "description": "Based on the ceramic SSAPI level III+ side plate, the GP6 uses a polyethylene composite developed by Skynet Innovations. The redesign raises durability from 15 to 50 and provides class 6 protection. Fits either side pocket of any Gen Pro body armour."
+      }
+    }
+  },
+  "674815ec6117b257c6e111c8": {
+    "itemTplToClone": "6575d561b15fef3dd4051670",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Soft Front",
+        "shortName": "L4 S F",
+        "description": "Level 4 Front Soft"
+      }
+    }
+  },
+  "674815ec641a9f1bb68bab6d": {
+    "itemTplToClone": "6575d56b16c2762fba005818",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Soft Back",
+        "shortName": "L4 S B",
+        "description": "Level 4 Back Soft"
+      }
+    }
+  },
+  "674815ecdb459a28b668fc79": {
+    "itemTplToClone": "6575d57a16c2762fba00581c",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Left Side",
+        "shortName": "L4 L S",
+        "description": "Level 4 Left Side Soft"
+      }
+    }
+  },
+  "674815ece3ded39022053fae": {
+    "itemTplToClone": "6575d589b15fef3dd4051674",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Right Side",
+        "shortName": "L4 R S",
+        "description": "Level 4 Right Side Soft"
+      }
+    }
+  },
+  "674815ecf20ca8e28a207007": {
+    "itemTplToClone": "6575d598b15fef3dd4051678",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 15,
+      "MaxDurability": 15,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Collar",
+        "shortName": "L4 Col S",
+        "description": "Level 4 Collar Soft"
+      }
+    }
+  },
+  "674815eccd14065e712fcea8": {
+    "itemTplToClone": "6575d5b316c2762fba005824",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 15,
+      "MaxDurability": 15,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Left Arm",
+        "shortName": "L4 L A S",
+        "description": "Level 4 Left Arm Soft"
+      }
+    }
+  },
+  "674815ec15d194e288db973c": {
+    "itemTplToClone": "6575d5bd16c2762fba005828",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 15,
+      "MaxDurability": 15,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Right Arm",
+        "shortName": "L4 R A S",
+        "description": "Level 4 Right Arm Soft"
+      }
+    }
+  },
+  "674815ecb6ec0fc993474613": {
+    "itemTplToClone": "6575d5a616c2762fba005820",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Groin Front",
+        "shortName": "L4 G F S",
+        "description": "939245c9869ec98332c30740"
+      }
+    }
+  },
+  "674815ecc8b88445f9a13188": {
+    "itemTplToClone": "6575c326c6700bd6b40e8a80",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 4 Groin Back",
+        "shortName": "L4 G B S",
+        "description": "Level 4 Groin Back Soft"
+      }
+    }
+  },
+  "674815ec8d8662dfb3fc1a3e": {
+    "itemTplToClone": "68a5eaab48f18317750a0b92",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 45,
+      "MaxDurability": 45,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Soft Front",
+        "shortName": "L5 S F",
+        "description": "Level 5 Front Soft"
+      }
+    }
+  },
+  "674815ec31070cbae03365b2": {
+    "itemTplToClone": "68a5ea26200341f12e08de79",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 45,
+      "MaxDurability": 45,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Soft Back",
+        "shortName": "L5 S B",
+        "description": "Level 5 Back Soft"
+      }
+    }
+  },
+  "674815ec89e3e2c55c654b08": {
+    "itemTplToClone": "68a5eb4c200341f12e08e7d1",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Left Side",
+        "shortName": "L5 L S",
+        "description": "Level 5 Left Side Soft"
+      }
+    }
+  },
+  "674815ecdddc59b1d72b2169": {
+    "itemTplToClone": "68a5eba93acdf023050b1c15",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Right Side",
+        "shortName": "L5 R S",
+        "description": "Level 5 Right Side Soft"
+      }
+    }
+  },
+  "67481bf4c77efad1cb48527f": {
+    "itemTplToClone": "68a5ea756e534ad0110eca16",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Collar",
+        "shortName": "L5 Col S",
+        "description": "Level 5 Collar Soft"
+      }
+    }
+  },
+  "67481bf46fa544e0d0357e7e": {
+    "itemTplToClone": "68a5eb16c4e56258880dfe96",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Left Arm",
+        "shortName": "L5 L A S",
+        "description": "Level 5 Left Arm Soft"
+      }
+    }
+  },
+  "67481bf474ac349eced3014e": {
+    "itemTplToClone": "68a5eb856e534ad0110efa05",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Right Arm",
+        "shortName": "L5 R A S",
+        "description": "Level 5 Right Arm Soft"
+      }
+    }
+  },
+  "67481bf4cc9bed5d1db21528": {
+    "itemTplToClone": "68a5eadd2c125bac5a097cbf",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Groin Front",
+        "shortName": "L5 G F S",
+        "description": "7c9c18e012eec4fb50b02703"
+      }
+    }
+  },
+  "67481bf4faed67e9d5f30b6e": {
+    "itemTplToClone": "6575c326c6700bd6b40e8a80",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 45,
+      "MaxDurability": 45,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 5 Groin Back",
+        "shortName": "L5 G B S",
+        "description": "Level 5 Groin Back Soft"
+      }
+    }
+  },
+  "67481bf40d9547b0aedb624a": {
+    "itemTplToClone": "6575c2adefc786cd9101a5d9",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 50,
+      "MaxDurability": 50,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Soft Front",
+        "shortName": "L6 S F",
+        "description": "Level 6 Front Soft"
+      }
+    }
+  },
+  "67481bf4c3dfefbad9cb28ac": {
+    "itemTplToClone": "6575c2be52b7f8c76a05ee25",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 50,
+      "MaxDurability": 50,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Soft Back",
+        "shortName": "L6 S B",
+        "description": "Level 6 Back Soft"
+      }
+    }
+  },
+  "67481bf46267aa430cf15cd4": {
+    "itemTplToClone": "6575c2cd52b7f8c76a05ee29",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Left Side",
+        "shortName": "L6 L S",
+        "description": "Level 6 Left Side Soft"
+      }
+    }
+  },
+  "67481bf48712e0d318e274ce": {
+    "itemTplToClone": "6575c2d852b7f8c76a05ee2d",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Right Side",
+        "shortName": "L6 R S",
+        "description": "Level 6 Right Side Soft"
+      }
+    }
+  },
+  "67481bf41c82c08a792913fa": {
+    "itemTplToClone": "6575c2e4efc786cd9101a5dd",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Collar",
+        "shortName": "L6 Col S",
+        "description": "Level 6 Collar Soft"
+      }
+    }
+  },
+  "67481bf486f9d98bbd700a6c": {
+    "itemTplToClone": "6575c2f7efc786cd9101a5e1",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Left Arm",
+        "shortName": "L6 L A S",
+        "description": "Level 6 Left Arm Soft"
+      }
+    }
+  },
+  "67481bf456c6ae99674319e3": {
+    "itemTplToClone": "6575c30352b7f8c76a05ee31",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 25,
+      "MaxDurability": 25,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Right Arm",
+        "shortName": "L6 R A S",
+        "description": "Level 6 Right Arm Soft"
+      }
+    }
+  },
+  "67481bf4cc19dfda170096f1": {
+    "itemTplToClone": "6575c31b52b7f8c76a05ee35",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Groin Front",
+        "shortName": "L6 G F S",
+        "description": "9fc5e82f7b70e740566d8c3d"
+      }
+    }
+  },
+  "67481bf499015cbb8dc01861": {
+    "itemTplToClone": "6575c326c6700bd6b40e8a80",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 20,
+      "MaxDurability": 20,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Level 6 Groin Back",
+        "shortName": "L6 G B S",
+        "description": "Level 6 Groin Back Soft"
+      }
+    }
+  },
+  "67e179c97ded878d55fb8d4c": {
+    "itemTplToClone": "5ac8d6885acfc400180ae7b0",
+    "parentId": "5a341c4086f77401f2541505",
+    "handbookParentId": "5b47574386f77428ca22b330",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "mod_equipment_000",
+          "_id": "5ac8d6885acfc400180ae7b2",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "674815ecb107ad4bd99235e4"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_nvg",
+          "_id": "5ac8d6885acfc400180ae7b3",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5c0558060db834001b735271"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "5ac8d6885acfc400180ae7b4",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5a398b75c4a282000a51a266",
+                  "5a398ab9c4a282000c5a9842"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_equipment_002",
+          "_id": "5c0e6acbd174af02a96252f8",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "69134cc64dbd6823605fe7a5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "Helmet_top",
+          "_id": "078d02db6a795aee21c4a1e5",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67e179c918736ce8a8093d5f",
+                "Filter": [
+                  "67e179c918736ce8a8093d5f"
+                ],
+                "armorColliders": [
+                  "ParietalHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Helmet_back",
+          "_id": "2f7b634dc30831c5515b27a2",
+          "_parent": "67e179c97ded878d55fb8d4c",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "67e179c98a64adc341e461ba",
+                "Filter": [
+                  "67e179c98a64adc341e461ba"
+                ],
+                "armorColliders": [
+                  "BackHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "Weight": 1.5,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "ConflictingItems": [
+        "60a7ad2a2198820d95707a2e",
+        "60a7ad3a0c5cb24b0134664a",
+        "60363c0c92ec1c31037959f5",
+        "6a56665a3b664c6b2c0d784a",
+        "5645bcc04bdc2d363b8b4572",
+        "69c1632ca078dbb51e0e31b5",
+        "69c163b17c7040819b086502",
+        "628e4e576d783146b124c64d",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "69c14efe66c213ea750e1960",
+        "69c14fa8b33aad3beb036878",
+        "69c139c022093da1c50a8808",
+        "6a5615d8a166c11ce900e1a6",
+        "6033fa48ffd42c541047f728",
+        "693bb59250fafa102607aeb7",
+        "5aa2ba71e5b5b000137b758f",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "6a566628d1d0c640e6034ebb",
+        "69d3c156cdeff2f448010e2e",
+        "5f60cd6cf2bcbb675b00dac6",
+        "69c264c00f660b3f0d058fcf",
+        "69c26593ea474c30ad069f8f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "5ea058e01dbce517f324b3e2"
+      ],
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk6_fast_charcoal_02186e20cc48.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 400000,
+    "fleaPriceRoubles": 400000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 6 Combat Prototype Helmet",
+        "shortName": "SI-GP6",
+        "description": "Skynet Innovations’ most advanced experimental combat helmet. Designed for specialist assault teams operating in extreme threat environments, the GP6 sacrifices weight savings in favour of maximum ballistic protection. The programme was suspended before final military certification. Natalya bought the stolen GP6 helmets from the same insider at Skynet Innovations’ testing facilities who supplied the assault suits.\n\nFeatures class 6 crown and nape protection. Only GP6 side armour and GP6 SLAAP reinforcement plates fit this helmet.\n\nCompatible hearing protection is limited to CENS ProFlex DX5 and Peltor TEP-300."
+      }
+    }
+  },
+  "67e179c918736ce8a8093d5f": {
+    "itemTplToClone": "657f8ec5f4c82973640b234c",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype Crown Armour",
+        "shortName": "GP6 Crown",
+        "description": "Class 6 crown armour designed exclusively for the Skynet Innovations GP6 combat prototype helmet."
+      }
+    }
+  },
+  "67e179c98a64adc341e461ba": {
+    "itemTplToClone": "657f8f10f4c82973640b2350",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype Nape Armour",
+        "shortName": "GP6 Nape",
+        "description": "Class 6 nape armour designed exclusively for the Skynet Innovations GP6 combat prototype helmet."
+      }
+    }
+  },
+  "674815ecb107ad4bd99235e4": {
+    "itemTplToClone": "5a16badafcdbcb001865f72d",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5645bcc04bdc2d363b8b4572",
+        "5aa2ba71e5b5b000137b758f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "6033fa48ffd42c541047f728",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "5f60cd6cf2bcbb675b00dac6"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "6",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 1,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk6_side_charcoal_d1589355e941bcfd8bb.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 175000,
+    "fleaPriceRoubles": 175000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype Side Armour",
+        "shortName": "GP6 Sides",
+        "description": "Class 6 side armour designed exclusively for the Skynet Innovations GP6 combat prototype helmet."
+      }
+    }
+  },
+  "69134cc64dbd6823605fe7a5": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5c1a1e3f2e221602b66cc4c2",
+        "5bd071d786f7747e707b93a3",
+        "5bd0716d86f774171822ef4b",
+        "5bd06f5d86f77427101ad47c",
+        "5b432c305acfc40019478128",
+        "5e54f79686f7744022011103",
+        "5b4326435acfc433000ed01d",
+        "5e71f6be86f77429f2683c44",
+        "5b432b2f5acfc4771e1c6622",
+        "5b4325355acfc40019478126",
+        "5e54f76986f7740366043752",
+        "5b432b6c5acfc4001a599bf0",
+        "5e71fad086f77422443d4604",
+        "572b7fa524597762b747ce82",
+        "59e7715586f7742ee5789605",
+        "5ab8f85d86f7745cd93a1cf5",
+        "5a16ba61fcdbcb098008728a",
+        "5a16b672fcdbcb001912fa83",
+        "5a16b7e1fcdbcb00165aa6c9",
+        "5aa7e3abe5b5b000171d064d",
+        "5e00cdd986f7747473332240"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "ArmorType": "Light",
+      "armorClass": "6",
+      "Durability": 40,
+      "MaxDurability": 40,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 1.4,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk6_slaap_charcoal_d1c1535a589.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 325000,
+    "fleaPriceRoubles": 325000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Prototype SLAAP Plate",
+        "shortName": "GP6 SLAAP",
+        "description": "A class 6 SLAAP reinforcement plate designed exclusively for the Skynet Innovations GP6 combat prototype helmet."
+      }
+    }
+  },
+  "674888cc37cd20bcbef66a48": {
+    "itemTplToClone": "639346cc1c8f182ad90c8972",
+    "parentId": "5448e53e4bdc2d60728b4567",
+    "handbookParentId": "5b5f6f6c86f774093f2ecf0b",
+    "overrideProperties": {
+      "Grids": [
+        {
+          "_id": "68f78b770f9862b81cbd6bfb",
+          "_name": "main",
+          "_parent": "674888cc37cd20bcbef66a48",
+          "_props": {
+            "cellsH": 5,
+            "cellsV": 7,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a",
+                  "5c093db286f7740a1b2617e3",
+                  "5e2af55f86f7746d4159f07c",
+                  "5c0a840b86f7742ffa4f2482",
+                  "5b7c710788a4506dec015957",
+                  "5c127c4486f7745625356c13",
+                  "5aafbcd986f7745e590fff23",
+                  "59fb016586f7746d0d4b423a",
+                  "59fb042886f7746c5005a7b2",
+                  "59fb023c86f7746d0d4b423c",
+                  "5b6d9ce188a4501afc1b2b25"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "mousePenalty": -1,
+      "speedPenaltyPercent": -1,
+      "weaponErgonomicPenalty": 0,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 1.25,
+      "GridLayoutName": "",
+      "Prefab": {
+        "path": "assets/content/items/equipment/backpack_trooper_35/natalya_gp4_pack_olive000000000000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 750000,
+    "fleaPriceRoubles": 750000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Heavy Reconnaissance Pack",
+        "shortName": "SI-GP4 Pack",
+        "description": "Skynet Innovations adapted the Tasmanian Tiger Trooper 35 for heavy reconnaissance patrols. A reinforced harness keeps the 35-litre pack close to the body when moving through dense cover. Natalya’s insider stole the olive prototypes from the testing facilities along with the first GP4 armour sets."
+      }
+    }
+  },
+  "674815ec8bf2e801d82c322e": {
+    "itemTplToClone": "603409c80ca681766b6a0fb2",
+    "parentId": "5448e5724bdc2ddf718b4568",
+    "handbookParentId": "5b47574386f77428ca22b331",
+    "overrideProperties": {
+      "BlindnessProtection": 0.7,
+      "Durability": 35,
+      "MaxDurability": 35,
+      "armorClass": "6",
+      "weaponErgonomicPenalty": 0,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0.02
+    },
+    "handbookPriceRoubles": 350000,
+    "fleaPriceRoubles": 350000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Prototype Ballistic Eyewear",
+        "shortName": "SI-PBE",
+        "description": "Skynet Innovations developed these experimental shooting glasses from the NPP KlASS Condor. The redesigned lenses raise ballistic protection from class 1 to class 6 and durability from 25 to 35. The complete pair weighs just 20 grams. The insider at Skynet Innovations’ testing facilities slipped a handful of these glasses into the final batch of stolen combat prototypes sold to Natalya."
+      }
+    }
+  },
+  "6749758d4506d299770ddcb2": {
+    "itemTplToClone": "590c678286f77426c9660122",
+    "parentId": "5448f39d4bdc2d0a728b4568",
+    "handbookParentId": "5b47574386f77428ca22b338",
+    "overrideProperties": {
+      "effects_damage": {
+        "HeavyBleeding": {
+          "cost": 105,
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMax": 0,
+          "healthPenaltyMin": 0
+        },
+        "LightBleeding": {
+          "cost": 15,
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMax": 0,
+          "healthPenaltyMin": 0
+        }
+      },
+      "medUseTime": 2,
+      "hpResourceRate": 80,
+      "MaxHpResource": 600,
+      "Weight": 0.8
+    },
+    "handbookPriceRoubles": 45000,
+    "fleaPriceRoubles": 45000,
+    "locales": {
+      "en": {
+        "name": "IFAKv2 individual first aid kit",
+        "shortName": "IFAKv2",
+        "description": "IFAKv2 is a personal medical kit issued to soldiers in service. The official first aid kit in the U.S. Marine Corps IFAK (Individual First Aid Kit of the United States Marine Corps). The Mk2 simply revolves around treating bleeds and traumas removing any unnesscary components."
+      }
+    }
+  },
+  "674974348af9189fcc136a7e": {
+    "itemTplToClone": "60098ad7c2240c0fe85c570a",
+    "parentId": "5448f39d4bdc2d0a728b4568",
+    "handbookParentId": "5b47574386f77428ca22b338",
+    "overrideProperties": {
+      "effects_damage": {
+        "HeavyBleeding": {
+          "cost": 85,
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMax": 0,
+          "healthPenaltyMin": 0
+        },
+        "LightBleeding": {
+          "cost": 15,
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMax": 0,
+          "healthPenaltyMin": 0
+        }
+      },
+      "medUseTime": 2,
+      "hpResourceRate": 120,
+      "MaxHpResource": 700,
+      "Weight": 1.2
+    },
+    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 65000,
+    "locales": {
+      "en": {
+        "name": "AFAKv2 tactical individual first aid kit",
+        "shortName": "AFAKv2",
+        "description": "AFAKv2 (Adaptive First Aid Kit). A more advanced version of the IFAK individual first aid kit. The Mk2 simply revolves around treating bleeds and traumas removing any unnesscary components."
+      }
+    }
+  },
+  "67e179c9ff1e5acc5f7af6db": {
+    "itemTplToClone": "5e8488fa988a8701445df1e4",
+    "parentId": "5448f3ac4bdc2dce718b4569",
+    "handbookParentId": "5b47574386f77428ca22b339",
+    "overrideProperties": {
+      "MaxHpResource": 6,
+      "Weight": 0.06
+    },
+    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 35000,
+    "locales": {
+      "en": {
+        "name": "CALOK-B hemostatic applicator v2",
+        "shortName": "CALOK-B V2",
+        "description": "The CALOK-B applicator hemostatic agent allows you to inject hemostatic granules through a wound opening directly to the source of bleeding in just a few seconds. Just has a larger capacity for treating bleeds."
+      }
+    }
+  },
+  "67e179c92d755ef8ae908854": {
+    "itemTplToClone": "5af0454c86f7746bf20992e8",
+    "parentId": "5448f3ac4bdc2dce718b4569",
+    "handbookParentId": "5b47574386f77428ca22b339",
+    "overrideProperties": {
+      "MaxHpResource": 10,
+      "Weight": 0.035
+    },
+    "handbookPriceRoubles": 25000,
+    "fleaPriceRoubles": 25000,
+    "locales": {
+      "en": {
+        "name": "Aluminum splint v2",
+        "shortName": "Alu splint v2",
+        "description": "An aluminum splint for fixing damaged bones in place.It's a bigger roll!"
+      }
+    }
+  },
+  "6a3ddcb52eb14980a1ec2701": {
+    "itemTplToClone": "5aafbde786f774389d0cbc0f",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "Width": 4,
+      "Height": 2,
+      "Grids": [
+        {
+          "_name": "main",
+          "_id": "6a3ddcb52eb14980a1ec2702",
+          "_parent": "6a3ddcb52eb14980a1ec2701",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5485a8684bdc2da71d8b4567",
+                  "543be5cb4bdc2deb348b4568"
+                ]
+              }
+            ],
+            "cellsH": 9,
+            "cellsV": 9,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "Prefab": {
+        "path": "assets/content/items/containers/natalya_personal_ammo_crate01/natalya_personal_ammo_crate01.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 5000000,
+    "fleaPriceRoubles": 5000000,
+    "locales": {
+      "en": {
+        "name": "Natalya's Personal Ammunition Case",
+        "shortName": "N.A.C.",
+        "description": "A wooden ammunition case from Natalya's own stock. She's crossed your name off the training ledger, but she hasn't quite got round to changing the warning on the lid. Holds loose rounds and boxed ammunition."
+      },
+      "ru": {
+        "name": "Личный патронный ящик Натальи",
+        "shortName": "Ящик Н.",
+        "description": "Деревянный ящик для патронов и пачек боеприпасов. Наталья уже вычеркнула тебя из списка учеников, а вот предупреждение на крышке осталось."
+      }
+    }
+  },
+  "a9eac9c72c83098192c56002": {
+    "itemTplToClone": "59fb023c86f7746d0d4b423c",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "Width": 4,
+      "Height": 2,
+      "Grids": [
+        {
+          "_name": "main",
+          "_id": "e892c21ef439d45b61ef2b1a",
+          "_parent": "a9eac9c72c83098192c56002",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5422acb9af1c889c16000029",
+                  "5448fe124bdc2da5018b4567"
+                ]
+              }
+            ],
+            "cellsH": 10,
+            "cellsV": 10,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "Prefab": {
+        "path": "assets/content/items/containers/natalya_personal_weapons_case_01/natalya_personal_weapons_case_01.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 5000000,
+    "fleaPriceRoubles": 5000000,
+    "locales": {
+      "en": {
+        "name": "Natalya’s Personal Weapons Case",
+        "shortName": "N.W.C.",
+        "description": "Natalya kept this case under the counter through all ten assessments. Inside the lid, a handwritten note reads, “Ten signatures. You can stop borrowing mine now.” Holds weapons, magazines and weapon parts."
+      },
+      "ru": {
+        "name": "Личный оружейный кейс Натальи",
+        "shortName": "Кейс Н.",
+        "description": "Все десять зачётов Наталья держала этот кейс под прилавком. Под крышкой записка от руки: «Десять подписей. Теперь можешь не одалживать мои». Для оружия, магазинов и оружейных модулей."
+      }
+    }
+  },
+  "6ea10c6aa446b3725c56f178": {
+    "itemTplToClone": "5ac8d6885acfc400180ae7b0",
+    "parentId": "5a341c4086f77401f2541505",
+    "handbookParentId": "5b47574386f77428ca22b330",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "mod_equipment_000",
+          "_id": "6a22d3dfab0eeb2d81af4785",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "9a8c394c830ea04a05c0bf61"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_nvg",
+          "_id": "522e96de1fddc0f3e9270098",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5c0558060db834001b735271"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "91f50b7a73fa0374d37b1f0d",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5a398b75c4a282000a51a266",
+                  "5a398ab9c4a282000c5a9842"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_equipment_002",
+          "_id": "374ebe96df284ab075415607",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "cdf34c39d1f04d984d1ee197"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "Helmet_top",
+          "_id": "e284b934db52901907f932cb",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "129b82804f26b10647f8811b",
+                "Filter": [
+                  "129b82804f26b10647f8811b"
+                ],
+                "armorColliders": [
+                  "ParietalHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Helmet_back",
+          "_id": "c79ab6d0ad12f0416cbc8887",
+          "_parent": "6ea10c6aa446b3725c56f178",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "0b1c4e23644f667d8193e216",
+                "Filter": [
+                  "0b1c4e23644f667d8193e216"
+                ],
+                "armorColliders": [
+                  "BackHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "Weight": 1,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "ConflictingItems": [
+        "60a7ad2a2198820d95707a2e",
+        "60a7ad3a0c5cb24b0134664a",
+        "60363c0c92ec1c31037959f5",
+        "6a56665a3b664c6b2c0d784a",
+        "5645bcc04bdc2d363b8b4572",
+        "69c1632ca078dbb51e0e31b5",
+        "69c163b17c7040819b086502",
+        "628e4e576d783146b124c64d",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "69c14efe66c213ea750e1960",
+        "69c14fa8b33aad3beb036878",
+        "69c139c022093da1c50a8808",
+        "6a5615d8a166c11ce900e1a6",
+        "6033fa48ffd42c541047f728",
+        "693bb59250fafa102607aeb7",
+        "5aa2ba71e5b5b000137b758f",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "6a566628d1d0c640e6034ebb",
+        "69d3c156cdeff2f448010e2e",
+        "5f60cd6cf2bcbb675b00dac6",
+        "69c264c00f660b3f0d058fcf",
+        "69c26593ea474c30ad069f8f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "5ea058e01dbce517f324b3e2"
+      ],
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk4_fast_olive_ae6b165cf3ce6f3.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 175000,
+    "fleaPriceRoubles": 175000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 4 Combat Prototype Helmet",
+        "shortName": "SI-GP4",
+        "description": "An experimental lightweight combat helmet developed by Skynet Innovations as part of its Gen Pro ballistic protection programme. Built around a modified FAST platform, the GP4 was intended for reconnaissance and rapid deployment units. Natalya bought these stolen combat prototypes from an insider at Skynet Innovations’ testing facilities.\n\nFeatures class 4 crown and nape protection. Only GP4 side armour and GP4 SLAAP reinforcement plates fit this helmet.\n\nCompatible hearing protection is limited to CENS ProFlex DX5 and Peltor TEP-300."
+      }
+    }
+  },
+  "129b82804f26b10647f8811b": {
+    "itemTplToClone": "657f8ec5f4c82973640b234c",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype Crown Armour",
+        "shortName": "GP4 Crown",
+        "description": "Class 4 crown armour designed exclusively for the Skynet Innovations GP4 combat prototype helmet."
+      }
+    }
+  },
+  "0b1c4e23644f667d8193e216": {
+    "itemTplToClone": "657f8f10f4c82973640b2350",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype Nape Armour",
+        "shortName": "GP4 Nape",
+        "description": "Class 4 nape armour designed exclusively for the Skynet Innovations GP4 combat prototype helmet."
+      }
+    }
+  },
+  "9a8c394c830ea04a05c0bf61": {
+    "itemTplToClone": "5a16badafcdbcb001865f72d",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5645bcc04bdc2d363b8b4572",
+        "5aa2ba71e5b5b000137b758f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "6033fa48ffd42c541047f728",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "5f60cd6cf2bcbb675b00dac6"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "4",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0.5,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk4_side_olive_848e748921d24f3e48889e.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 75000,
+    "fleaPriceRoubles": 75000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype Side Armour",
+        "shortName": "GP4 Sides",
+        "description": "Class 4 side armour designed exclusively for the Skynet Innovations GP4 combat prototype helmet."
+      }
+    }
+  },
+  "cdf34c39d1f04d984d1ee197": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5c1a1e3f2e221602b66cc4c2",
+        "5bd071d786f7747e707b93a3",
+        "5bd0716d86f774171822ef4b",
+        "5bd06f5d86f77427101ad47c",
+        "5b432c305acfc40019478128",
+        "5e54f79686f7744022011103",
+        "5b4326435acfc433000ed01d",
+        "5e71f6be86f77429f2683c44",
+        "5b432b2f5acfc4771e1c6622",
+        "5b4325355acfc40019478126",
+        "5e54f76986f7740366043752",
+        "5b432b6c5acfc4001a599bf0",
+        "5e71fad086f77422443d4604",
+        "572b7fa524597762b747ce82",
+        "59e7715586f7742ee5789605",
+        "5ab8f85d86f7745cd93a1cf5",
+        "5a16ba61fcdbcb098008728a",
+        "5a16b672fcdbcb001912fa83",
+        "5a16b7e1fcdbcb00165aa6c9",
+        "5aa7e3abe5b5b000171d064d",
+        "5e00cdd986f7747473332240"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "ArmorType": "Light",
+      "armorClass": "4",
+      "Durability": 30,
+      "MaxDurability": 30,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 1,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk4_slaap_olive_04935c530ce65d.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 200000,
+    "fleaPriceRoubles": 200000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP4 Prototype SLAAP Plate",
+        "shortName": "GP4 SLAAP",
+        "description": "A class 4 SLAAP reinforcement plate designed exclusively for the Skynet Innovations GP4 combat prototype helmet."
+      }
+    }
+  },
+  "f408668ab4816d0a45f72363": {
+    "itemTplToClone": "5ac8d6885acfc400180ae7b0",
+    "parentId": "5a341c4086f77401f2541505",
+    "handbookParentId": "5b47574386f77428ca22b330",
+    "overrideProperties": {
+      "Slots": [
+        {
+          "_name": "mod_equipment_000",
+          "_id": "8848753287983ee37e134c74",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "9bd89528edc266b8f8139768"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_nvg",
+          "_id": "78514c09dd14c3b87e46507c",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5c0558060db834001b735271"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "4a1456c1db2cd283f459831e",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "5a398b75c4a282000a51a266",
+                  "5a398ab9c4a282000c5a9842"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_equipment_002",
+          "_id": "1537bc2ade3b40f9387ecb2c",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "4620e1e7920240ac3cf851c4"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "Helmet_top",
+          "_id": "6cc68d28b3269e7ffa578285",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "e0206b9995bd577ad696d80a",
+                "Filter": [
+                  "e0206b9995bd577ad696d80a"
+                ],
+                "armorColliders": [
+                  "ParietalHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Helmet_back",
+          "_id": "72896d78b6fa0e9e8ff8b767",
+          "_parent": "f408668ab4816d0a45f72363",
+          "_props": {
+            "filters": [
+              {
+                "locked": true,
+                "Plate": "b361b6df23b910b37d6b6300",
+                "Filter": [
+                  "b361b6df23b910b37d6b6300"
+                ],
+                "armorColliders": [
+                  "BackHead"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ],
+      "Weight": 1.25,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "FaceShieldComponent": false,
+      "FaceShieldMask": "NoMask",
+      "ConflictingItems": [
+        "60a7ad2a2198820d95707a2e",
+        "60a7ad3a0c5cb24b0134664a",
+        "60363c0c92ec1c31037959f5",
+        "6a56665a3b664c6b2c0d784a",
+        "5645bcc04bdc2d363b8b4572",
+        "69c1632ca078dbb51e0e31b5",
+        "69c163b17c7040819b086502",
+        "628e4e576d783146b124c64d",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "69c14efe66c213ea750e1960",
+        "69c14fa8b33aad3beb036878",
+        "69c139c022093da1c50a8808",
+        "6a5615d8a166c11ce900e1a6",
+        "6033fa48ffd42c541047f728",
+        "693bb59250fafa102607aeb7",
+        "5aa2ba71e5b5b000137b758f",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "6a566628d1d0c640e6034ebb",
+        "69d3c156cdeff2f448010e2e",
+        "5f60cd6cf2bcbb675b00dac6",
+        "69c264c00f660b3f0d058fcf",
+        "69c26593ea474c30ad069f8f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "5ea058e01dbce517f324b3e2"
+      ],
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk5_fast_ranger_5e04b22469d357.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 275000,
+    "fleaPriceRoubles": 275000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations Gen Pro 5 Combat Prototype Helmet",
+        "shortName": "SI-GP5",
+        "description": "The second operational prototype in Skynet Innovations’ Gen Pro programme. Developed for frontline infantry, the GP5 incorporates an improved ballistic composite designed to increase protection while maintaining operational mobility. An insider at Skynet Innovations’ testing facilities stole a batch of GP5 helmets intended for infantry trials and sold them to Natalya.\n\nFeatures class 5 crown and nape protection. Only GP5 side armour and GP5 SLAAP reinforcement plates fit this helmet.\n\nCompatible hearing protection is limited to CENS ProFlex DX5 and Peltor TEP-300."
+      }
+    }
+  },
+  "e0206b9995bd577ad696d80a": {
+    "itemTplToClone": "657f8ec5f4c82973640b234c",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 35,
+      "MaxDurability": 35,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype Crown Armour",
+        "shortName": "GP5 Crown",
+        "description": "Class 5 crown armour designed exclusively for the Skynet Innovations GP5 combat prototype helmet."
+      }
+    }
+  },
+  "b361b6df23b910b37d6b6300": {
+    "itemTplToClone": "657f8f10f4c82973640b2350",
+    "parentId": "65649eb40bf0ed77b8044453",
+    "handbookParentId": "6564b96a189fe36f356d177c",
+    "overrideProperties": {
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 35,
+      "MaxDurability": 35,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0
+    },
+    "handbookPriceRoubles": 10000,
+    "fleaPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype Nape Armour",
+        "shortName": "GP5 Nape",
+        "description": "Class 5 nape armour designed exclusively for the Skynet Innovations GP5 combat prototype helmet."
+      }
+    }
+  },
+  "9bd89528edc266b8f8139768": {
+    "itemTplToClone": "5a16badafcdbcb001865f72d",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5645bcc04bdc2d363b8b4572",
+        "5aa2ba71e5b5b000137b758f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "6033fa48ffd42c541047f728",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "5f60cd6cf2bcbb675b00dac6"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": "5",
+      "Durability": 35,
+      "MaxDurability": 35,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 0.75,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk5_side_ranger_5c5f627b66d5499743fe1.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 125000,
+    "fleaPriceRoubles": 125000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype Side Armour",
+        "shortName": "GP5 Sides",
+        "description": "Class 5 side armour designed exclusively for the Skynet Innovations GP5 combat prototype helmet."
+      }
+    }
+  },
+  "4620e1e7920240ac3cf851c4": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5c1a1e3f2e221602b66cc4c2",
+        "5bd071d786f7747e707b93a3",
+        "5bd0716d86f774171822ef4b",
+        "5bd06f5d86f77427101ad47c",
+        "5b432c305acfc40019478128",
+        "5e54f79686f7744022011103",
+        "5b4326435acfc433000ed01d",
+        "5e71f6be86f77429f2683c44",
+        "5b432b2f5acfc4771e1c6622",
+        "5b4325355acfc40019478126",
+        "5e54f76986f7740366043752",
+        "5b432b6c5acfc4001a599bf0",
+        "5e71fad086f77422443d4604",
+        "572b7fa524597762b747ce82",
+        "59e7715586f7742ee5789605",
+        "5ab8f85d86f7745cd93a1cf5",
+        "5a16ba61fcdbcb098008728a",
+        "5a16b672fcdbcb001912fa83",
+        "5a16b7e1fcdbcb00165aa6c9",
+        "5aa7e3abe5b5b000171d064d",
+        "5e00cdd986f7747473332240"
+      ],
+      "ArmorMaterial": "UHMWPE",
+      "ArmorType": "Light",
+      "armorClass": "5",
+      "Durability": 35,
+      "MaxDurability": 35,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 1.2,
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Prefab": {
+        "path": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk5_slaap_ranger_7af90eb13815e.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 250000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Prototype SLAAP Plate",
+        "shortName": "GP5 SLAAP",
+        "description": "A class 5 SLAAP reinforcement plate designed exclusively for the Skynet Innovations GP5 combat prototype helmet."
+      }
+    }
+  },
+  "876a8205c41c16328909ab5a": {
+    "itemTplToClone": "67458730df3c1da90b0b052b",
+    "parentId": "5448e53e4bdc2d60728b4567",
+    "handbookParentId": "5b5f6f6c86f774093f2ecf0b",
+    "overrideProperties": {
+      "Grids": [
+        {
+          "_id": "f22f06e84af7f1435014410c",
+          "_name": "main",
+          "_parent": "876a8205c41c16328909ab5a",
+          "_props": {
+            "cellsH": 5,
+            "cellsV": 8,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a",
+                  "5c093db286f7740a1b2617e3",
+                  "5e2af55f86f7746d4159f07c",
+                  "5c0a840b86f7742ffa4f2482",
+                  "5b7c710788a4506dec015957",
+                  "5c127c4486f7745625356c13",
+                  "5aafbcd986f7745e590fff23",
+                  "59fb016586f7746d0d4b423a",
+                  "59fb042886f7746c5005a7b2",
+                  "59fb023c86f7746d0d4b423c",
+                  "5b6d9ce188a4501afc1b2b25"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "mousePenalty": -2,
+      "speedPenaltyPercent": -2,
+      "weaponErgonomicPenalty": -1,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 2,
+      "GridLayoutName": "",
+      "Prefab": {
+        "path": "assets/content/items/equipment/backpack_tactical_rush100/natalya_gp5_pack_ranger00000000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 1200000,
+    "fleaPriceRoubles": 1200000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP5 Infantry Field Pack",
+        "shortName": "SI-GP5 Pack",
+        "description": "Skynet Innovations reworked the 5.11 Tactical RUSH 100 for infantry trials. The GP5 trades the original divided storage for one full-length compartment, with room for longer equipment. Natalya bought these ranger green prototypes from the insider who stole them from the testing facilities."
+      }
+    }
+  },
+  "dc174b0f433438a665ae75d2": {
+    "itemTplToClone": "68947a8ce4bf255d1b0ca759",
+    "parentId": "5448e53e4bdc2d60728b4567",
+    "handbookParentId": "5b5f6f6c86f774093f2ecf0b",
+    "overrideProperties": {
+      "Grids": [
+        {
+          "_id": "ee82a72d22e43e393e38242e",
+          "_name": "main",
+          "_parent": "dc174b0f433438a665ae75d2",
+          "_props": {
+            "cellsH": 6,
+            "cellsV": 8,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a",
+                  "5c093db286f7740a1b2617e3",
+                  "5e2af55f86f7746d4159f07c",
+                  "5c0a840b86f7742ffa4f2482",
+                  "5b7c710788a4506dec015957",
+                  "5c127c4486f7745625356c13",
+                  "5aafbcd986f7745e590fff23",
+                  "59fb016586f7746d0d4b423a",
+                  "59fb042886f7746c5005a7b2",
+                  "59fb023c86f7746d0d4b423c",
+                  "5b6d9ce188a4501afc1b2b25"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "mousePenalty": -3,
+      "speedPenaltyPercent": -3,
+      "weaponErgonomicPenalty": -2,
+      "RepairCost": 50,
+      "RepairSpeed": 0,
+      "Weight": 3,
+      "GridLayoutName": "",
+      "Prefab": {
+        "path": "assets/content/items/equipment/backpack_bd_modular_pack_45/natalya_gp6_pack_charcoal00000000000000000.bundle",
+        "rcid": ""
+      }
+    },
+    "handbookPriceRoubles": 1750000,
+    "fleaPriceRoubles": 1750000,
+    "locales": {
+      "en": {
+        "name": "Skynet Innovations GP6 Heavy Assault Pack",
+        "shortName": "SI-GP6 Pack",
+        "description": "Based on the Tasmanian Tiger Modular Pack 45 Plus, the GP6 was built to carry assault team supplies. Skynet Innovations widened the main compartment and reinforced the suspension to bear the extra load. These charcoal packs were among the last prototypes stolen from the testing facilities and sold to Natalya."
+      }
+    }
+  },
+  "68fb317c96929d0aa401cc41": {
+    "itemTplToClone": "5c0a840b86f7742ffa4f2482",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "Width": 4,
+      "Height": 4,
+      "Grids": [
+        {
+          "_name": "main",
+          "_id": "68fb317c96929d0aa401cc42",
+          "_parent": "68fb317c96929d0aa401cc41",
+          "_props": {
+            "filters": [
+              {
+                "ExcludedFilter": [],
+                "Filter": [
+                  "5448eb774bdc2d0a728b4567",
+                  "543be5f84bdc2dd4348b456a",
+                  "567143bf4bdc2d1a0f8b4567",
+                  "5448fe124bdc2da5018b4567",
+                  "5448e53e4bdc2d60728b4567",
+                  "5448e5284bdc2dcb718b4567",
+                  "60b0f6c058e0b0481a09ad11",
+                  "5aafbde786f774389d0cbc0f",
+                  "619cbf9e0a7c3a1a2731940a",
+                  "5c093db286f7740a1b2617e3",
+                  "5e2af55f86f7746d4159f07c",
+                  "619cbf7d23893217ec30b689",
+                  "59fafd4b86f7745ca07e1232",
+                  "62a09d3bcf4a99369e262447",
+                  "5d235bb686f77443f4331278",
+                  "5c127c4486f7745625356c13",
+                  "5aafbcd986f7745e590fff23",
+                  "59fb016586f7746d0d4b423a",
+                  "5c093e3486f77430cb02e593",
+                  "590c60fc86f77412b13fddcf",
+                  "5783c43d2459774bbe137486",
+                  "5422acb9af1c889c16000029",
+                  "543be6674bdc2df1348b4569",
+                  "5448ecbe4bdc2d60728b4568",
+                  "543be5e94bdc2df1348b4568",
+                  "5447e1d04bdc2dff2f8b4567",
+                  "567849dd4bdc2d150f8b456e",
+                  "543be5664bdc2dd4348b4569",
+                  "5485a8684bdc2da71d8b4567",
+                  "543be5cb4bdc2deb348b4568",
+                  "543be5dd4bdc2deb348b4569",
+                  "6a31807f17005505b70d5827",
+                  "6a3182dc6cd8de21cf0a3a7d",
+                  "6a31830dde69ceafd805afa0",
+                  "6a317b9692cfdcddcb02a58e",
+                  "6a3181f178450ec91c0ea1aa",
+                  "6a31824878450ec91c0ea1ae",
+                  "6a3183258f113efdb7093622",
+                  "6a31828557705071410ca00e",
+                  "6a3182b72fd891345e047eef",
+                  "543be6564bdc2df4348b4568",
+                  "6759673c76e93d8eb20b2080",
+                  "67d3ed3271c17ff82e0a5b0b",
+                  "5447e0e74bdc2d3c308b4567",
+                  "693bfb50d5c25889e701d444",
+                  "6937ecc3dbdccab44605fcf0",
+                  "6937ecd37713b904480013ac",
+                  "688b2dba67bf6fa26c07e918",
+                  "67600929bd0a0549d70993f6",
+                  "6937eccbfd921faceb0dfecd",
+                  "697883474afb9f7de10380ba",
+                  "66bc98a01a47be227a5e956e",
+                  "69f9d319c906cd16da03b374"
+                ]
+              }
+            ],
+            "cellsH": 12,
+            "cellsV": 12,
+            "minCount": 0,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "isSortingTable": false
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false,
+      "CanRequireOnRagfair": false,
+      "Prefab": {
+        "path": "assets/content/items/containers/item_container_junkbox/natalya_personal_item_case_01.bundle",
+        "rcid": ""
+      },
+      "Weight": 5
+    },
+    "handbookPriceRoubles": 15000000,
+    "fleaPriceRoubles": 15000000,
+    "locales": {
+      "en": {
+        "name": "Natalya’s Personal Item Case",
+        "shortName": "N.I.C.",
+        "description": "A reinforced case used to evacuate Natalya’s people through Terminal. The warning on the lid still stands for everyone except you. Inside, Natalya left a note. “You got my people out. Whatever you put in here is yours to keep.”"
+      },
+      "ru": {
+        "name": "Личный кейс Натальи для вещей",
+        "shortName": "N.I.C.",
+        "description": "Усиленный кейс с эвакуации в Терминале. Предупреждение на крышке касается всех, кроме тебя. Внутри записка от Натальи. «Ты вывел моих людей. Всё, что положишь сюда, твоё»."
+      }
+    }
+  }
+}
