@@ -49,12 +49,6 @@
       ]
     },
     {
-      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk4_trooper_olive_136f63ca3009.bundle",
-      "dependencyKeys": [
-        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
-      ]
-    },
-    {
       "key": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk5_slaap_ranger_7af90eb13815e.bundle",
       "dependencyKeys": [
         "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle"
@@ -73,12 +67,6 @@
       ]
     },
     {
-      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk5_trooper_ranger_714f183b57b.bundle",
-      "dependencyKeys": [
-        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
-      ]
-    },
-    {
       "key": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk6_slaap_charcoal_d1c1535a589.bundle",
       "dependencyKeys": [
         "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle"
@@ -94,12 +82,6 @@
       "key": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk6_fast_charcoal_02186e20cc48.bundle",
       "dependencyKeys": [
         "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
-      ]
-    },
-    {
-      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk6_trooper_charcoal_5f95ae41d.bundle",
-      "dependencyKeys": [
-        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
       ]
     },
     {
