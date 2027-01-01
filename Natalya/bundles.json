@@ -1,0 +1,130 @@
+{
+  "manifest": [
+    {
+      "key": "assets/content/items/containers/natalya_personal_ammo_crate01/natalya_personal_ammo_crate01.bundle",
+      "dependencyKeys": [
+        "assets/content/items/containers/rand_item_container_woodenbox/rand_item_container_woodenbox.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/containers/natalya_personal_weapons_case_01/natalya_personal_weapons_case_01.bundle",
+      "dependencyKeys": [
+        "assets/content/items/containers/item_container_tarkov_battlepass/item_container_tarkov_battlepass.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/armor_custom_thorintcar/natalya_genpro4_integrated_carrier0000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/armor_custom_thorintcar/item_equipment_armor_custom_thorintcar.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/rig_bd4_firstspear/natalya_genpro5_firstspear000000000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/rig_bd4_firstspear/item_equipment_armor_bd4_firstspear.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/armor_iotv/natalya_genpro6_iotv00000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/armor_iotv/item_equipment_armor_iotv.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk4_slaap_olive_04935c530ce65d.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk4_side_olive_848e748921d24f3e48889e.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast_side_armor/item_equipment_helmet_opscore_fast_side_armor.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk4_fast_olive_ae6b165cf3ce6f3.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk4_trooper_olive_136f63ca3009.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk5_slaap_ranger_7af90eb13815e.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk5_side_ranger_5c5f627b66d5499743fe1.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast_side_armor/item_equipment_helmet_opscore_fast_side_armor.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk5_fast_ranger_5e04b22469d357.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk5_trooper_ranger_714f183b57b.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_gentex_slaap/natalya_mk6_slaap_charcoal_d1c1535a589.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast_side_armor/natalya_mk6_side_charcoal_d1589355e941bcfd8bb.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast_side_armor/item_equipment_helmet_opscore_fast_side_armor.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_opscore_fast/natalya_mk6_fast_charcoal_02186e20cc48.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_tk_heavy_trooper/natalya_mk6_trooper_charcoal_5f95ae41d.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_tk_heavy_trooper/item_equipment_helmet_tk_heavy_trooper.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/backpack_trooper_35/natalya_gp4_pack_olive000000000000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/backpack_trooper_35/item_equipment_backpack_trooper_35.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/backpack_tactical_rush100/natalya_gp5_pack_ranger00000000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/backpack_tactical_rush100/item_equipment_tactical_rush100.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/backpack_bd_modular_pack_45/natalya_gp6_pack_charcoal00000000000000000.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/backpack_bd_modular_pack_45/item_equipment_backpack_bd_modular_pack_45.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/containers/item_container_junkbox/natalya_personal_item_case_01.bundle",
+      "dependencyKeys": [
+        "assets/content/items/containers/item_container_junkbox/item_container_junkbox_common.bundle"
+      ]
+    }
+  ]
+}
